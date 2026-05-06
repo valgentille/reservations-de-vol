@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.uca.Tests" tests="12" skipped="0" failures="0" errors="0" timestamp="2025-04-26T12:15:28" hostname="ada.local.isima.fr" time="0.08">
+  <properties/>
+  <testcase name="testOutOfRange()" classname="com.uca.Tests" time="0.013"/>
+  <testcase name="testRomanNumberComparable()" classname="com.uca.Tests" time="0.001"/>
+  <testcase name="testRomanToDecimal()" classname="com.uca.Tests" time="0.001"/>
+  <testcase name="testInvalidRomanAntecedents()" classname="com.uca.Tests" time="0.001"/>
+  <testcase name="testInvalidRomanFormats()" classname="com.uca.Tests" time="0.002"/>
+  <testcase name="testRoundTripConversion()" classname="com.uca.Tests" time="0.044"/>
+  <testcase name="testRomanNumberSetters()" classname="com.uca.Tests" time="0.002"/>
+  <testcase name="testRomanNumberConstructors()" classname="com.uca.Tests" time="0.002"/>
+  <testcase name="testRomanNumberAsNumber()" classname="com.uca.Tests" time="0.0"/>
+  <testcase name="testDecimalToRoman()" classname="com.uca.Tests" time="0.001"/>
+  <testcase name="testNegativeValues()" classname="com.uca.Tests" time="0.002"/>
+  <testcase name="testInvalidRomanRepetitions()" classname="com.uca.Tests" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
